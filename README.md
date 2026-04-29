@@ -8,6 +8,13 @@ DevAgent-Flow is a high-performance framework designed to automate the entire so
 - **Self-Healing Loop**: Automatic bug detection and code refinement.
 - **Enterprise-Ready**: Integrated with GitLab CI/CD and Vector DBs for context-aware coding.
 
+🛠 Tech Stack
+LLM Orchestration: LangGraph / LangChain (Used for DAG-based multi-agent state management)
+Models: GPT-4o / Claude 3.5 Sonnet (Primary reasoning engine)
+Vector Database: Pinecone / Milvus (For context-aware RAG and long-term memory)
+Backend: Python 3.10+ / FastAPI
+Infrastructure: Docker, GitLab CI/CD integration
+
 ## 🏗 System Architecture
 ```mermaid
 graph TD
